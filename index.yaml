@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  myapp-sharodiya:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-04-23T09:21:46.228228099Z"
+    description: A Helm chart for Kubernetes
+    digest: 9040285aa1fc11f6b3c17f9a89da670c95c610ec6e6459ce0a8a520519aca199
+    name: myapp-sharodiya
+    type: application
+    urls:
+    - https/sharodiya8.github.io/helm-charts/myapp-sharodiya-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-23T09:21:46.227457716Z"
